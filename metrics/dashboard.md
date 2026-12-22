@@ -1,6 +1,6 @@
 # Repository-statistik: Salvationdk/tiny-refuel
 
-Senest kørt (UTC): **2026-12-21 11:45 UTC**
+Senest kørt (UTC): **2026-12-22 11:30 UTC**
 
 | Måling | Antal | Dækning |
 |---|---:|---|
